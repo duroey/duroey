@@ -9,7 +9,7 @@
 
 ### Repositories
 
-- **[MyType](https://github.com/duroey/MyType)** — Voice-first macOS desktop Agent control plane in Swift, built on Type4Me. Combines live dictation with Qwen3-Embedding session search, spoken intent routing, native Codex/Claude context handoff, and a unified menu-bar Inbox.
+- **[MyType](https://github.com/duroey/MyType)** — A voice-first macOS workspace written in Swift and built on [Type4Me](https://github.com/joewongjc/type4me). Dictate and polish text, find and resume Codex or Claude sessions by voice, hand off work with its context, and track replies and updates in a shared Inbox.
 - **[dsh-study-tree](https://github.com/duroey/dsh-study-tree/blob/main/README.en.md)** — Branching session navigator plugin for DeepSeek Harness in TypeScript ([v0.1.6](https://github.com/duroey/dsh-study-tree/releases/tag/v0.1.6)). Forks persistent Agent sessions from selected spans or side questions so recursive detours keep the main thread clear.
 - **[ai-hardware-inspiration](https://github.com/duroey/ai-hardware-inspiration)** — Combinatorial hardware ideation pipeline in Python across 51 sensors, 42 actuators, and 1,560 product carriers with Claude concept synthesis and Grok competitor lookup.
 
